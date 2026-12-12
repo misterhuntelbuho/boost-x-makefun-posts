@@ -6,6 +6,8 @@
 
 Entry for the make.fun bounty "Boost make.fun's newest posts on X": four quote posts from one public X account, each quoting a different recent @makefunai post, listed in POSTS.json.
 
+Before copying anything, `main.ts` validates that POSTS.json lists 1-4 X status URLs, all from one and the same X account, with no duplicates. Only after that check passes does it copy POSTS.json to the output directory unchanged.
+
 ## Run it
 
 ```sh
